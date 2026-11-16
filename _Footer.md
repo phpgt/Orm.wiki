@@ -1,0 +1,1 @@
+PHP.GT/Orm builds on [PHP.GT/Database](https://github.com/PhpGt/Database/wiki) and [PHP.GT/SqlBuilder](https://github.com/PhpGt/SqlBuilder/wiki). These pages describe the work towards the first stable release.
